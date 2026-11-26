@@ -1,0 +1,158 @@
+{
+    "i18n.application.title": "Prezius",
+    "i18n.application.organization.name": "Office fédéral de l'informatique et de la télécommunication",
+    "i18n.application.processHeader.submit": "Transmettre la demande",
+    "ERROR": {
+        "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "Une erreur s'est produite dans la banque de données",
+        "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Saisie non valide",
+        "ACCESS_FORBIDDEN": "Vous ne disposez pas des droits pour cette action"
+    },
+    "i18n.forbidden": {
+        "noAccess": "Pas d'accès",
+        "infos": "Informations relatives à l'enregistrement :",
+        "link": "https://www.bazg.admin.ch/bazg/fr/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+    },
+    "i18n.prezius.hallmarking": {
+        "hallmarkings": {
+            "title": "Hallmarkings"
+        },
+        "positionList": {
+            "goodsType": {
+                "WATCH_CASE": "Boîtes de montre",
+                "JEWELRY": "Autres ouvrages",
+                "NO_CONTROL": "Sans contrôle (poinçonnement suppl.)"
+            },
+            "hallmarkingMethodCount": {
+                "double": "Poinçon double",
+                "single": "Poinçon simple"
+            },
+            "title": "Demande {{orderBusiness}}",
+            "hallmarkingType": {
+                "SINGLE_SWISS": "St-Bernard",
+                "SINGLE_INTERNATIONAL": "Balance",
+                "DOUBLE": "St-B., Balance",
+                "null": "-"
+            },
+            "table": {
+                "title": "Poinçonnements",
+                "positionNumber": "Pos",
+                "goodsType": "Type de poinçonnement",
+                "metals": "Métaux",
+                "batchCount": "Lots",
+                "pieceCount": "Pièces",
+                "hallmarkingType": "Poinçons",
+                "mechanicalHallmarkingCount": "P. mécaniques",
+                "laserHallmarkingCount": "P. Laser",
+                "secondaryActions": {
+                    "edit": "Modifier"
+                },
+                "empty": {
+                    "content": "Pas de position disponible"
+                },
+                "hallmarkingDone": "Confirmé"
+            }
+        },
+        "positionDetails": {
+            "form": {
+                "goodsType": {
+                    "options": {
+                        "WATCH_CASE": "Boîtes de montres",
+                        "JEWELRY": "Autres ouvrages",
+                        "NO_CONTROL": "Sans contrôle (poinçonnement suppl.)"
+                    },
+                    "label": "Type de poinçonnement"
+                },
+                "title": "Données de poinçonnement",
+                "metals": {
+                    "label": "Métaux",
+                    "options": {
+                        "au": "Au",
+                        "ag": "Ag",
+                        "pl": "Pt",
+                        "pd": "Pd"
+                    }
+                },
+                "batchCount": {
+                    "label": "Lots"
+                },
+                "pieceCount": {
+                    "label": "Pièces"
+                }
+            },
+            "title": "Poinçonnement - Position",
+            "hallmarkingType": {
+                "SINGLE_SWISS": "Poinçon simple St.-Bernard",
+                "SINGLE_INTERNATIONAL": "Poinçon simple Balance",
+                "DOUBLE": "Poinçon double"
+            },
+            "hallmarkingMethod": {
+                "MECHANICAL": "Mécanique",
+                "LASER": "Laser"
+            },
+            "hallmarkings": {
+                "table": {
+                    "title": "Poinçonnements",
+                    "hallmarkingType": "Poinçonnement",
+                    "hallmarkingMethod": "Méthode",
+                    "hallmarkingToolReference": "Outil",
+                    "secondaryActions": {
+                        "edit": "Modifier",
+                        "delete": "Supprimer"
+                    },
+                    "empty": {
+                        "content": "Pas de poinçonnement disponible"
+                    }
+                }
+            },
+            "setHallmarkingDone": "Confirmer"
+        },
+        "hallmarkingForm": {
+            "title": {
+                "edit": "Modifier le poinçonnement",
+                "create": "Ajouter un poinçonnement"
+            },
+            "cancel": "Annuler",
+            "edit": "Enregistrer",
+            "add": "Ajouter",
+            "hallmarkingType": {
+                "label": "Poinçonnement",
+                "hint": "Aide",
+                "options": {
+                    "SINGLE_SWISS": "Poinçon simple St.-Bernard",
+                    "SINGLE_INTERNATIONAL": "Poinçon simple Balance",
+                    "DOUBLE": "Poinçon double"
+                }
+            },
+            "hallmarkingMethod": {
+                "label": "Méthode",
+                "hint": "Aide",
+                "options": {
+                    "MECHANICAL": "Mécanique",
+                    "LASER": "Laser"
+                }
+            },
+            "hallmarkingToolReference": {
+                "label": "Poinçon / Laser n°",
+                "hint": "Aide"
+            }
+        },
+        "qrScanModal": {
+            "cancel": "Annuler",
+            "submit": "OK",
+            "title": "Scanner le code QR de la demande",
+            "scannedText": {
+                "label": "Demande/Position ID",
+                "hint": "Veuillez scanner le QR code de la demande"
+            }
+        }
+    },
+    "i18n.application.version": "Version",
+    "i18n.navigation.preziusInfo": "Prezius Info",
+    "i18n.navigation.application": "Demandes",
+    "i18n.navigation.matchmaking": "Matchmaking",
+    "i18n.navigation.invoices": "Factures",
+    "i18n.navigation.reporting": "Reporting",
+    "i18n.navigation.orders": "Demandes",
+    "i18n.navigation.protocols": "Protocoles",
+    "i18n.navigation.audit": "Audit"
+}

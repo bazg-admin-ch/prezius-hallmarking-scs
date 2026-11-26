@@ -1,0 +1,21 @@
+[
+  {
+    "id": "d0a38069-1e17-4429-b751-77ee66fc06ab",
+    "positionNumber": 1,
+    "goodsType": "WATCH_CASE",
+    "batchCount": 1,
+    "pieceCount": 10,
+    "hasSilver": true,
+    "hasGold": true,
+    "hasPlatinum": false,
+    "hasPalladium": false,
+    "hallmarkingType": "DOUBLE",
+    "hallmarkingMethod": "MECHANICAL",
+    "hallmarkingDone": false,
+    "singleMechanicalHallmarkingCount": 0,
+    "doubleMechanicalHallmarkingCount": 1,
+    "singleLaserHallmarkingCount": 0,
+    "doubleLaserHallmarkingCount": 0,
+    "hallmarkable": true
+  }
+]

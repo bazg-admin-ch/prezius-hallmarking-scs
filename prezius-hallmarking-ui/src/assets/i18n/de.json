@@ -1,0 +1,155 @@
+{
+    "i18n.application.title": "Prezius",
+    "i18n.application.organization.name": "Bundesamt für Informatik und Telekommunikation",
+    "i18n.application.processHeader.submit": "Auftrag übermitteln",
+    "i18n.application.version": "Version",
+    "ERROR": {
+        "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "In der Datenbank ist ein Fehler aufgetreten",
+        "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Ungültige Eingabe",
+        "ACCESS_FORBIDDEN": "Sie haben keine Berechtigung für diese Aktion"
+    },
+    "i18n.forbidden": {
+        "noAccess": "Kein Zugriff",
+        "infos": "Informationen zur Registrierung:",
+        "link": "https://www.bazg.admin.ch/bazg/de/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+    },
+    "i18n.prezius.hallmarking": {
+        "positionList": {
+            "title": "Auftrag {{orderBusiness}}",
+            "goodsType": {
+                "WATCH_CASE": "Uhrgehäuse",
+                "JEWELRY": "Andere Waren",
+                "NO_CONTROL": "Ohne Prüfung (zus. Stempelung)"
+            },
+            "hallmarkingType": {
+                "SINGLE_SWISS": "Bernh.",
+                "SINGLE_INTERNATIONAL": "Waage",
+                "DOUBLE": "Bernh., Waage",
+                "null": "-"
+            },
+            "hallmarkingMethodCount": {
+                "single": "Einzelpunze",
+                "double": "Doppelpunze"
+            },
+            "table": {
+                "title": "Punzierungen",
+                "positionNumber": "Pos",
+                "goodsType": "Punzierungsart",
+                "metals": "Metalle",
+                "batchCount": "Lose",
+                "pieceCount": "Stücke",
+                "hallmarkingType": "Punzen",
+                "hallmarkingDone": "Bestätigt",
+                "mechanicalHallmarkingCount": "P. Mechanisch",
+                "laserHallmarkingCount": "P. Laser",
+                "secondaryActions": {
+                    "edit": "Bearbeiten"
+                },
+                "empty": {
+                    "content": "Keine Positionen vorhanden"
+                }
+            }
+        },
+        "positionDetails": {
+            "title": "Punzierung - Position",
+            "setHallmarkingDone": "Bestätigen",
+            "hallmarkingType": {
+                "SINGLE_SWISS": "Einzelpunze Bernhardiner",
+                "SINGLE_INTERNATIONAL": "Einzelpunze Waage",
+                "DOUBLE": "Doppelpunze"
+            },
+            "hallmarkingMethod": {
+                "MECHANICAL": "Mechanisch",
+                "LASER": "Laser"
+            },
+            "form": {
+                "title": "Punzierungsdaten",
+                "goodsType": {
+                    "label": "Punzierungsart",
+                    "options": {
+                        "WATCH_CASE": "Uhrgehäuse",
+                        "JEWELRY": "Andere Waren",
+                        "NO_CONTROL": "Ohne Prüfung (zus. Stempelung)"
+                    }
+                },
+                "metals": {
+                    "label": "Metalle",
+                    "options": {
+                        "au": "Au",
+                        "ag": "Ag",
+                        "pl": "Pt",
+                        "pd": "Pd"
+                    }
+                },
+                "batchCount": {
+                    "label": "Lose"
+                },
+                "pieceCount": {
+                    "label": "Stücke"
+                }
+            },
+            "hallmarkings": {
+                "table": {
+                    "title": "Punzierungen",
+                    "hallmarkingType": "Punzierung",
+                    "hallmarkingMethod": "Methode",
+                    "hallmarkingToolReference": "Werkzeug",
+                    "secondaryActions": {
+                        "edit": "Bearbeiten",
+                        "delete": "Löschen"
+                    },
+                    "empty": {
+                        "content": "Keine Punzierungen vorhanden"
+                    }
+                }
+            }
+        },
+        "hallmarkingForm": {
+            "title": {
+                "edit": "Punzierung bearbeiten",
+                "create": "Punzierung hinzufügen"
+            },
+            "cancel": "Abbrechen",
+            "edit": "Speichern",
+            "add": "Hinzufügen",
+            "hallmarkingType": {
+                "label": "Punzierung",
+                "hint": "Hilfe Beschreibung",
+                "options": {
+                    "SINGLE_SWISS": "Einzelpunze Bernhardiner",
+                    "SINGLE_INTERNATIONAL": "Einzelpunze Waage",
+                    "DOUBLE": "Doppelpunze"
+                }
+            },
+            "hallmarkingMethod": {
+                "label": "Methode",
+                "hint": "Hilfe Beschreibung",
+                "options": {
+                    "MECHANICAL": "Mechanisch",
+                    "LASER": "Laser"
+                }
+            },
+            "hallmarkingToolReference": {
+                "label": "Punzen / Laser Nr.",
+                "hint": "Hilfe Beschreibung"
+            }
+        },
+        "qrScanModal": {
+            "title": "Auftrag QR Code scannen",
+            "cancel": "Abbrechen",
+            "submit": "OK",
+            "scannedText": {
+                "label": "Auftrag/Position ID",
+                "hint": "Scannen Sie den QR Code auf dem Auftrag"
+            }
+        }
+    },
+  "i18n.navigation.preziusInfo": "Prezius Info",
+  "i18n.navigation.application": "Gesuche",
+  "i18n.navigation.matchmaking": "Matchmaking",
+  "i18n.navigation.invoices": "Rechnungen",
+  "i18n.navigation.reporting": "Reporting",
+  "i18n.navigation.orders": "Aufträge",
+  "i18n.navigation.protocols": "Protokolle",
+  "i18n.navigation.audit": "Audit"
+}

@@ -1,0 +1,47 @@
+<qd-dialog data-test-id="e2e-position-detail-dialog">
+  <!-- Position details (read-only) -->
+  <qd-section [config]="detailsConfig">
+    <form [formGroup]="form" [qdColumn]="4" [qdColumns]="4">
+      <qd-dropdown
+        data-test-id="e2e-goods-type"
+        formControlName="goodsType"
+        [config]="goodsTypeDropdownConfig"
+        [qdColumn]="2"
+      ></qd-dropdown>
+      <qd-checkboxes
+        data-test-id="e2e-metals"
+        formControlName="metals"
+        [config]="metalsCheckboxesConfig"
+        [qdColumn]="2"
+      ></qd-checkboxes>
+      <qd-input
+        data-test-id="e2e-batch-count"
+        formControlName="batchCount"
+        [config]="batchCountInputConfig"
+        [qdColumn]="2"
+      ></qd-input>
+      <qd-input
+        data-test-id="e2e-piece-count"
+        formControlName="pieceCount"
+        [config]="pieceCountInputConfig"
+        [qdColumn]="2"
+      ></qd-input>
+    </form>
+  </qd-section>
+  <!-- Hallmarkings -->
+  <qd-section [config]="hallmarkingConfig">
+    <qd-table
+      data-test-id="e2e-table-hallmarking-detail-view"
+      [qdColumn]="4"
+      [config]="hallmarkingTableConfig"
+      [data]="hallmarkingTableData | async"
+    ></qd-table>
+  </qd-section>
+  @if (showSetHallmarkingDoneDialogAction) {
+    <qd-section>
+      <button data-test-id="e2e-btn-submit-hallmarking" qdButton (click)="setHallmarkingDone()">
+        {{ "i18n.prezius.hallmarking.positionDetails.setHallmarkingDone" | translate }}
+      </button>
+    </qd-section>
+  }
+</qd-dialog>

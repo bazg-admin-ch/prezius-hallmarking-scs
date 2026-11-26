@@ -1,0 +1,41 @@
+publiccodeYmlVersion: 0.4.0
+name: prezius-hallmarking-scs
+url: https://github.com/bazg-admin-ch/prezius-hallmarking-scs
+softwareVersion: "0.5.0"
+platforms:
+  - web
+categories:
+  - business-process-management
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: Recording hallmarking methods, tools and completion for precious-metal order positions.
+    longDescription: >-
+      Prezius Hallmarking supports the recording of hallmarking work in the Swiss Federal
+      Office for Customs and Border Security's precious-metal control processes. It links
+      hallmarking records to order positions and lets staff maintain the hallmarking type,
+      method and tool reference. Users can inspect position details and mark hallmarking
+      work as complete. The service combines a web interface with event-driven integration
+      so connected Prezius services can follow the processing of an order.
+    features:
+      - Create and update hallmarking records for order positions
+      - Record hallmarking type, method and tool reference
+      - Retrieve position details and mark hallmarking work as complete
+legal:
+  license: Apache-2.0
+  mainCopyrightOwner: Bundesamt für Zoll und Grenzsicherheit BAZG
+  repoOwner: Bundesamt für Zoll und Grenzsicherheit BAZG
+maintenance:
+  type: internal
+  contacts:
+    - name: ALVA
+      email: alva@bazg.admin.ch
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - de
+    - fr
+    - it
+    - en
+releaseDate: "2026-11-24"

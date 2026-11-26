@@ -1,0 +1,24 @@
+{
+  "id": "8fee9d12-ea17-400e-a4ca-afb4db16fd96",
+  "orderId": "b921f1dd-3cbc-0495-fdab-8cd14d33f0aa",
+  "orderBusinessId": "eOMtThy",
+  "positionNumber": 5,
+  "goodsType": "NO_CONTROL",
+  "batchCount": 1,
+  "pieceCount": 10,
+  "hasSilver": true,
+  "hasGold": false,
+  "hasPlatinum": true,
+  "hasPalladium": false,
+  "hallmarkingType": "SINGLE_SWISS",
+  "hallmarkingMethod": "MECHANICAL",
+  "hallmarkingDone": true,
+  "hallmarkings": [
+    {
+      "id": "d0790615-54c7-4b62-bb80-819498c7d959",
+      "hallmarkingType": "DOUBLE",
+      "hallmarkingMethod": "MECHANICAL",
+      "hallmarkingToolReference": "toolReference"
+    }
+  ]
+}

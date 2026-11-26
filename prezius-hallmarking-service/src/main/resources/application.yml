@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: prezius-hallmarking-scs
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      schema: ${spring.jpa.properties.hibernate.default_schema}
+      maximum-pool-size: 10
+      pool-name: hikari-cp-${spring.application.name}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        order_by.default_null_ordering: last
+        default_schema: data
+    show-sql: false
+    open-in-view: false
+  flyway:
+    enabled: true
+    schema: ${spring.jpa.properties.hibernate.default_schema}
+server:
+  servlet:
+    context-path: /prezius-hallmarking
+
+frontend:
+  clientId: prezius-hallmarking-ui
+  redirectUrl: ${frontend.applicationUrl}/redirect
+  authority: ${jeap.security.oauth2.resourceserver.authorization-server.issuer}
+  tokenAwarePatterns:
+    - '${server.servlet.context-path}/api/.*'
+    - '${server.servlet.context-path}/ui-api/.*'
+
+adapter:
+  prezius:
+    client-id: "prezius-hallmarking-scs"
+    order:
+      client-id: ${adapter.prezius.client-id}
+
+
+# TLS enabled only for AWS
+jeap.web.tls.enabled: false

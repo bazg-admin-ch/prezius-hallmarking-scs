@@ -1,0 +1,158 @@
+{
+    "i18n.application.title": "Prezius",
+    "i18n.application.organization.name": "Ufficio federale dell'informatica e della telecomunicazione",
+    "i18n.application.processHeader.submit": "Invia domanda",
+    "ERROR": {
+        "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "Si è prodotto un errore nel database",
+        "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Inserzione non valida",
+        "ACCESS_FORBIDDEN": "Non si dispone dei permessi per questa azione"
+    },
+    "i18n.forbidden": {
+        "noAccess": "Nessun accesso",
+        "infos": "Informazioni relative alla registrazione:",
+        "link": "https://www.bazg.admin.ch/bazg/it/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+    },
+    "i18n.prezius.hallmarking": {
+        "hallmarkings": {
+            "title": "Hallmarkings"
+        },
+        "positionList": {
+            "table": {
+                "secondaryActions": {
+                    "edit": "Modifica"
+                },
+                "empty": {
+                    "content": "Nessuna posizione disponibile"
+                },
+                "title": "Punzonatura",
+                "positionNumber": "Pos",
+                "goodsType": "Tipo di punzonatura",
+                "metals": "Metalli",
+                "batchCount": "Lotti",
+                "pieceCount": "Pezzi",
+                "hallmarkingType": "Marchi",
+                "mechanicalHallmarkingCount": "M. meccanica",
+                "laserHallmarkingCount": "M. Laser",
+                "hallmarkingDone": "Confermato"
+            },
+            "title": "Domanda {{orderBusiness}}",
+            "hallmarkingType": {
+                "SINGLE_INTERNATIONAL": "Bilancia",
+                "SINGLE_SWISS": "San Bernardo",
+                "DOUBLE": "San Bern., Bilancia",
+                "null": "-"
+            },
+            "goodsType": {
+                "WATCH_CASE": "Casse d'orologio",
+                "JEWELRY": "Altri lavori",
+                "NO_CONTROL": "Senza controllo (punzonatura suppl.)"
+            },
+            "hallmarkingMethodCount": {
+                "single": "Marchio singolo",
+                "double": "Marchio doppio"
+            }
+        },
+        "positionDetails": {
+            "hallmarkingMethod": {
+                "LASER": "Laser",
+                "MECHANICAL": "Meccanica"
+            },
+            "form": {
+                "goodsType": {
+                    "label": "Tipo di punzonatura",
+                    "options": {
+                        "JEWELRY": "Altri lavori",
+                        "WATCH_CASE": "Casse d'orologio",
+                        "NO_CONTROL": "Senza controllo (punzonatura suppl.)"
+                    }
+                },
+                "metals": {
+                    "options": {
+                        "ag": "Ag",
+                        "au": "Au",
+                        "pd": "Pd",
+                        "pl": "Pt"
+                    },
+                    "label": "Metalli"
+                },
+                "batchCount": {
+                    "label": "Lotti"
+                },
+                "pieceCount": {
+                    "label": "Pezzi"
+                },
+                "title": "Dati di punzonatura"
+            },
+            "title": "Punzonatura - Posizione",
+            "hallmarkingType": {
+                "SINGLE_SWISS": "Marchio singolo San Bernardo",
+                "SINGLE_INTERNATIONAL": "Marchio singolo Bilancia",
+                "DOUBLE": "Marchio doppio"
+            },
+            "hallmarkings": {
+                "table": {
+                    "title": "Punzonatura",
+                    "hallmarkingType": "Punzonatura",
+                    "hallmarkingMethod": "Metodo",
+                    "hallmarkingToolReference": "Strumento",
+                    "secondaryActions": {
+                        "edit": "Modifica",
+                        "delete": "Elimina"
+                    },
+                    "empty": {
+                        "content": "Nessuna punzonatura disponibile"
+                    }
+                }
+            },
+            "setHallmarkingDone": "Confermare"
+        },
+        "hallmarkingForm": {
+            "title": {
+                "edit": "Modifica punzonatura",
+                "create": "Aggiungi punzonatura"
+            },
+            "cancel": "Annulla",
+            "edit": "Salva",
+            "add": "Aggiungi",
+            "hallmarkingType": {
+                "label": "Punzonatura",
+                "options": {
+                    "SINGLE_SWISS": "Marchio singolo San Bernardo",
+                    "SINGLE_INTERNATIONAL": "Marchio singolo Bilancia",
+                    "DOUBLE": "Marchio doppio"
+                },
+                "hint": "Aiuto"
+            },
+            "hallmarkingMethod": {
+                "label": "Metodo",
+                "options": {
+                    "MECHANICAL": "Meccanica",
+                    "LASER": "Laser"
+                },
+                "hint": "Aiuto"
+            },
+            "hallmarkingToolReference": {
+                "label": "Marchio / Laser no.",
+                "hint": "Aiuto"
+            }
+        },
+        "qrScanModal": {
+            "cancel": "Annulla",
+            "submit": "OK",
+            "scannedText": {
+                "label": "Domanda/Posizione ID",
+                "hint": "Scansionare il codice QR sull'ordine"
+            },
+            "title": "Scansionare il codice QR della domanda"
+        }
+    },
+    "i18n.application.version": "Versione",
+    "i18n.navigation.preziusInfo": "Prezius Info",
+    "i18n.navigation.application": "Domande",
+    "i18n.navigation.matchmaking": "Matchmaking",
+    "i18n.navigation.invoices": "Fatture",
+    "i18n.navigation.reporting": "Reporting",
+    "i18n.navigation.orders": "Domande",
+    "i18n.navigation.protocols": "Protocolli",
+    "i18n.navigation.audit": "Audit"
+}

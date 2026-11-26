@@ -1,0 +1,158 @@
+{
+    "i18n.application.title": "Prezius",
+    "i18n.application.organization.name": "Federal Office of Information Technology, Systems and Telecommunication",
+    "i18n.application.processHeader.submit": "Transmit order",
+    "ERROR": {
+        "TRANSPORT_COCKPIT_PERSISTENCE_ERROR": "An error has occurred in the database",
+        "TRANSPORT_COCKPIT_VALIDATION_ERROR": "Invalid data entry",
+        "ACCESS_FORBIDDEN": "You do not have the permissions for this action"
+    },
+    "i18n.forbidden": {
+        "noAccess": "No access",
+        "infos": "Informations about the registration:",
+        "link": "https://www.bazg.admin.ch/bazg/de/home/services/services-firmen/edelmetallkontrolle/prezius.html"
+    },
+    "i18n.prezius.hallmarking": {
+        "hallmarkings": {
+            "title": "Hallmarkings"
+        },
+        "positionList": {
+            "goodsType": {
+                "WATCH_CASE": "Watchcases",
+                "JEWELRY": "Other goods",
+                "NO_CONTROL": "Without control (additional hallmarking)"
+            },
+            "hallmarkingType": {
+                "SINGLE_SWISS": "St. Bernard",
+                "DOUBLE": "St. Bernard, Balance",
+                "SINGLE_INTERNATIONAL": "Balance",
+                "null": "-"
+            },
+            "hallmarkingMethodCount": {
+                "single": "Single mark",
+                "double": "Double mark"
+            },
+            "table": {
+                "mechanicalHallmarkingCount": "Mechanical marks",
+                "title": "Hallmarkings",
+                "positionNumber": "Pos",
+                "goodsType": "Type of hallmarking",
+                "metals": "Metals",
+                "batchCount": "Batchs",
+                "pieceCount": "Pieces",
+                "hallmarkingType": "Marks",
+                "laserHallmarkingCount": "Laser marks",
+                "secondaryActions": {
+                    "edit": "Modify"
+                },
+                "empty": {
+                    "content": "No position found"
+                },
+                "hallmarkingDone": "Confirmed"
+            },
+            "title": "Order {{orderBusiness}}"
+        },
+        "hallmarkingForm": {
+            "hallmarkingType": {
+                "hint": "Help description",
+                "options": {
+                    "DOUBLE": "Double mark",
+                    "SINGLE_SWISS": "Single mark St. Bernard",
+                    "SINGLE_INTERNATIONAL": "Single mark Balance"
+                },
+                "label": "Hallmarking"
+            },
+            "hallmarkingMethod": {
+                "hint": "Help description",
+                "label": "Method",
+                "options": {
+                    "MECHANICAL": "Mechanical",
+                    "LASER": "Laser"
+                }
+            },
+            "hallmarkingToolReference": {
+                "hint": "Help description",
+                "label": "Punchs / Laser no."
+            },
+            "edit": "Save",
+            "title": {
+                "edit": "Modify hallmarking",
+                "create": "Add hallmarking"
+            },
+            "cancel": "Cancel",
+            "add": "Add"
+        },
+        "positionDetails": {
+            "form": {
+                "goodsType": {
+                    "options": {
+                        "WATCH_CASE": "Watchcases",
+                        "JEWELRY": "Other goods",
+                        "NO_CONTROL": "Without control (additional hallmarking)"
+                    },
+                    "label": "Type of hallmarking"
+                },
+                "title": "Hallmarking's data",
+                "metals": {
+                    "options": {
+                        "pl": "Pt",
+                        "au": "Au",
+                        "ag": "Ag",
+                        "pd": "Pd"
+                    },
+                    "label": "Metals"
+                },
+                "batchCount": {
+                    "label": "Batchs"
+                },
+                "pieceCount": {
+                    "label": "Pieces"
+                }
+            },
+            "title": "Hallmarking - Position",
+            "hallmarkingType": {
+                "SINGLE_SWISS": "Single mark St. Bernard",
+                "SINGLE_INTERNATIONAL": "Single mark Balance",
+                "DOUBLE": "Double mark"
+            },
+            "hallmarkingMethod": {
+                "MECHANICAL": "Mechanical",
+                "LASER": "Laser"
+            },
+            "hallmarkings": {
+                "table": {
+                    "title": "Hallmarkings",
+                    "hallmarkingType": "Hallmarking",
+                    "hallmarkingMethod": "Method",
+                    "hallmarkingToolReference": "Tool",
+                    "secondaryActions": {
+                        "edit": "Modify",
+                        "delete": "Cancel"
+                    },
+                    "empty": {
+                        "content": "No hallmarking found"
+                    }
+                }
+            },
+            "setHallmarkingDone": "Confirm"
+        },
+        "qrScanModal": {
+            "submit": "OK",
+            "scannedText": {
+                "label": "Order/Position ID",
+                "hint": "Please scan the QR code of the order"
+            },
+            "title": "Scan the QR Code of the order",
+            "cancel": "Cancel"
+        }
+    },
+    "i18n.application.version": "Version",
+    "i18n.navigation.preziusInfo": "Prezius Info",
+    "i18n.navigation.application": "Applications",
+    "i18n.navigation.matchmaking": "Matchmaking",
+    "i18n.navigation.invoices": "Invoices",
+    "i18n.navigation.reporting": "Reporting",
+    "i18n.navigation.orders": "Orders",
+    "i18n.navigation.protocols": "Protocols",
+    "i18n.navigation.audit": "Audit"
+}

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>ch.admin.bit.jeap</groupId>
+        <artifactId>jeap-spring-boot-parent</artifactId>
+        <version>41.38.0</version>
+        <relativePath/> <!-- lookup parent from repository -->
+    </parent>
+
+    <url>https://github.com/bazg-admin-ch/prezius-hallmarking-scs</url>
+    <organization>
+        <name>Bundesamt für Zoll und Grenzsicherheit BAZG</name>
+        <url>https://www.bazg.admin.ch</url>
+    </organization>
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+    </licenses>
+    <scm>
+        <connection>scm:git:https://github.com/bazg-admin-ch/prezius-hallmarking-scs.git</connection>
+        <url>https://github.com/bazg-admin-ch/prezius-hallmarking-scs</url>
+    </scm>
+
+    <properties>
+        <sonar.coverage.exclusions>
+            **/*HallmarkingServiceApplication.java,**/*GlobalExceptionHandler.java,**/*Dto.java,**/hallmarking/config/*,
+        </sonar.coverage.exclusions>
+        <java.version>25</java.version>
+        <maven.compiler.release>25</maven.compiler.release>
+        <openapi.generator.version>7.27.0</openapi.generator.version>
+    </properties>
+
+    <groupId>ch.admin.bazg.prezius</groupId>
+    <artifactId>prezius-hallmarking-scs</artifactId>
+    <version>0.5.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>prezius-hallmarking-service</module>
+        <module>prezius-hallmarking-ui</module>
+        <module>prezius-hallmarking-scs-ui-api</module>
+    </modules>
+
+    <build>
+        <plugins>
+            <!-- Policy and plugin versions are managed by the jEAP parent. -->
+            <plugin>
+                <groupId>org.honton.chas</groupId>
+                <artifactId>license-maven-plugin</artifactId>
+                <configuration>
+                    <scopes>compile,runtime</scopes>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>license-maven-plugin</artifactId>
+                <configuration>
+                    <missingFile>${project.build.directory}/license-missing.properties</missingFile>
+                    <force>true</force>
+                </configuration>
+                <executions>
+                    <execution>
+                        <id>default-cli</id>
+                        <inherited>false</inherited>
+                    </execution>
+                    <execution>
+                        <id>add-third-party</id>
+                        <configuration>
+                            <generateBundle>true</generateBundle>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.6.1</version>
+            </plugin>
+            <plugin>
+                <groupId>au.com.dius.pact.provider</groupId>
+                <artifactId>maven</artifactId>
+                <!-- Actual publishing depends on a profile. Publishing gets activated in pipeline Jenkins builds by default.
+                     If there is a need to publish from local builds, enable the profile cdct-enable-publishing-local -->
+                <executions>
+                    <execution>
+                        <phase>test</phase>
+                        <goals>
+                            <goal>publish</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>

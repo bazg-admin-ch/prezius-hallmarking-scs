@@ -1,0 +1,29 @@
+<qd-dialog data-test-id="e2e-hallmarking-form-dialog">
+  <form [formGroup]="form" [qdColumn]="4" [qdColumns]="2">
+    <qd-radio-buttons data-test-id="e2e-radio-btn-hallmarking-type"
+                      formControlName="hallmarkingType"
+                      [config]="hallmarkingTypeRadioConfig"
+                      [qdColumn]="4">
+    </qd-radio-buttons>
+    <qd-radio-buttons data-test-id="e2e-radio-btn-hallmarking-method"
+                      formControlName="hallmarkingMethod"
+                      [config]="hallmarkingMethodRadioConfig"
+                      [qdColumn]="4">
+    </qd-radio-buttons>
+    <qd-input data-test-id="e2e-input-hallmarking-tool-reference"
+              formControlName="hallmarkingToolReference"
+              [config]="hallmarkingToolReferenceInputConfig"
+              [qdColumn]="4">
+    </qd-input>
+  </form>
+  <qd-dialog-action>
+    <button data-test-id="e2e-btn-close-modal" qdButton color="secondary" type="button" (click)="closeDialog()">
+      {{'i18n.prezius.hallmarking.hallmarkingForm.cancel' | translate}}
+    </button>
+    <button data-test-id="e2e-btn-submit-form" qdButton type="submit" color="primary" (click)="submitForm()" [disabled]="!form.valid">
+      {{ (isEditing ?
+      'i18n.prezius.hallmarking.hallmarkingForm.edit' :
+      'i18n.prezius.hallmarking.hallmarkingForm.add') | translate }}
+    </button>
+  </qd-dialog-action>
+</qd-dialog>
