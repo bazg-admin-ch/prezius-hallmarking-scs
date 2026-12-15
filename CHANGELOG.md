@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 - 2026-12-11
+
+- Return generic responses for internal errors while retaining technical details in server logs (ALVA-487).
+
 ## 0.5.1
 
 - Remove private documentation links from API metadata and clarify the public contribution policy.
