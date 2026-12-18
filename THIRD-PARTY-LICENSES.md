@@ -23,8 +23,8 @@ Apache License Version 2.0
  * prezius-complaint-updated-event - ch.admin.bazg.messagetype.prezius:prezius-complaint-updated-event
  * prezius-messaging-common - ch.admin.bazg.messagetype.prezius:prezius-messaging-common
  * prezius-position-hallmarking-done-event - ch.admin.bazg.messagetype.prezius:prezius-position-hallmarking-done-event
- * prezius-common-core - [ch.admin.bazg.prezius:prezius-common-core](https://github.com/jeap-admin-ch/jeap-spring-boot-parent/tree/main/prezius-common/prezius-common-core)
- * prezius-common-order-client - [ch.admin.bazg.prezius:prezius-common-order-client](https://github.com/jeap-admin-ch/jeap-spring-boot-parent/tree/main/prezius-common/prezius-common-order-client)
+ * prezius-common-core - [ch.admin.bazg.prezius:prezius-common-core](https://github.com/bazg-admin-ch/prezius-common/prezius-common-core)
+ * prezius-common-order-client - [ch.admin.bazg.prezius:prezius-common-order-client](https://github.com/bazg-admin-ch/prezius-common/prezius-common-order-client)
  * prezius-hallmarking-scs-ui-api - [ch.admin.bazg.prezius:prezius-hallmarking-scs-ui-api](https://github.com/bazg-admin-ch/prezius-hallmarking-scs/prezius-hallmarking-scs-ui-api)
  * prezius-hallmarking-ui - [ch.admin.bazg.prezius:prezius-hallmarking-ui](https://github.com/bazg-admin-ch/prezius-hallmarking-scs/prezius-hallmarking-ui)
  * ch.admin.bit.jeap:jeap-crypto-core - [ch.admin.bit.jeap:jeap-crypto-core](https://github.com/jeap-admin-ch/jeap-crypto/tree/main/jeap-crypto-core)
@@ -45,8 +45,11 @@ Apache License Version 2.0
  * ch.admin.bit.jeap:jeap-messaging-model - [ch.admin.bit.jeap:jeap-messaging-model](https://github.com/jeap-admin-ch/jeap-messaging/tree/main/jeap-messaging-model)
  * ch.admin.bit.jeap:jeap-messaging-outbox - [ch.admin.bit.jeap:jeap-messaging-outbox](https://github.com/jeap-admin-ch/jeap-messaging-outbox/tree/main/jeap-messaging-outbox)
  * ch.admin.bit.jeap:jeap-open-api-publisher-starter - [ch.admin.bit.jeap:jeap-open-api-publisher-starter](https://github.com/jeap-admin-ch/jeap-open-api-publisher/tree/main)
+ * ch.admin.bit.jeap:jeap-reaction-observer-configuration - [ch.admin.bit.jeap:jeap-reaction-observer-configuration](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-configuration)
  * ch.admin.bit.jeap:jeap-reaction-observer-core - [ch.admin.bit.jeap:jeap-reaction-observer-core](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-core)
  * ch.admin.bit.jeap:jeap-reaction-observer-events - [ch.admin.bit.jeap:jeap-reaction-observer-events](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-events)
+ * ch.admin.bit.jeap:jeap-reaction-observer-header-starter - [ch.admin.bit.jeap:jeap-reaction-observer-header-starter](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-header-starter)
+ * ch.admin.bit.jeap:jeap-reaction-observer-http - [ch.admin.bit.jeap:jeap-reaction-observer-http](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-http)
  * ch.admin.bit.jeap:jeap-reaction-observer-messaging - [ch.admin.bit.jeap:jeap-reaction-observer-messaging](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-messaging)
  * ch.admin.bit.jeap:jeap-reaction-observer-starter - [ch.admin.bit.jeap:jeap-reaction-observer-starter](https://github.com/jeap-admin-ch/jeap-reaction-observer/tree/main/jeap-reaction-observer-starter)
  * ch.admin.bit.jeap:jeap-spring-boot-application-starter - [ch.admin.bit.jeap:jeap-spring-boot-application-starter](https://github.com/jeap-admin-ch/jeap-spring-boot-starters/tree/main/jeap-spring-boot-application-starter)
@@ -65,7 +68,7 @@ Apache License Version 2.0
  * ch.admin.bit.jeap:jeap-spring-boot-tls-starter - [ch.admin.bit.jeap:jeap-spring-boot-tls-starter](https://github.com/jeap-admin-ch/jeap-spring-boot-tls-starter/tree/main/jeap-spring-boot-tls-starter)
  * ch.admin.bit.jeap:jeap-spring-boot-tx - [ch.admin.bit.jeap:jeap-spring-boot-tx](https://github.com/jeap-admin-ch/jeap-spring-boot-starters/tree/main/jeap-spring-boot-tx)
  * ch.admin.bit.jeap.messagetype.jeap:reaction-identified-event - [ch.admin.bit.jeap.messagetype.jeap:reaction-identified-event](https://github.com/jeap-admin-ch/jeap-message-type-registry/tree/main)
- * reactions-observed-event - [ch.admin.bit.jeap.messagetype.jeap:reactions-observed-event](https://github.com/jeap-admin-ch/jeap-message-type-registry/tree/main)
+ * ch.admin.bit.jeap.messagetype.jeap:reactions-observed-event - [ch.admin.bit.jeap.messagetype.jeap:reactions-observed-event](https://github.com/jeap-admin-ch/jeap-message-type-registry/tree/main)
  * libGDX jnigen library - [com.badlogicgames.jnigen:jnigen-commons](https://github.com/libgdx/gdx-jnigen)
  * libGDX jnigen library - [com.badlogicgames.jnigen:jnigen-loader](https://github.com/libgdx/gdx-jnigen)
  * com.dynatrace.hash4j:hash4j - [com.dynatrace.hash4j:hash4j](https://github.com/dynatrace-oss/hash4j)
@@ -186,11 +189,9 @@ Apache License Version 2.0
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-extension-trace-propagators](https://github.com/open-telemetry/opentelemetry-java)
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk](https://github.com/open-telemetry/opentelemetry-java)
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk-common](https://github.com/open-telemetry/opentelemetry-java)
- * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk-extension-autoconfigure-spi](https://github.com/open-telemetry/opentelemetry-java)
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk-logs](https://github.com/open-telemetry/opentelemetry-java)
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk-metrics](https://github.com/open-telemetry/opentelemetry-java)
  * OpenTelemetry Java - [io.opentelemetry:opentelemetry-sdk-trace](https://github.com/open-telemetry/opentelemetry-java)
- * OpenTelemetry Protocol - [io.opentelemetry.proto:opentelemetry-proto](https://github.com/open-telemetry/opentelemetry-proto-java)
  * OpenTelemetry Semantic Conventions Java - [io.opentelemetry.semconv:opentelemetry-semconv](https://github.com/open-telemetry/semantic-conventions-java)
  * perfmark:perfmark-api - [io.perfmark:perfmark-api](https://github.com/perfmark/perfmark)
  * Prometheus Metrics Config - [io.prometheus:prometheus-metrics-config](http://github.com/prometheus/client_java/client_java/prometheus-metrics-config)
@@ -199,9 +200,9 @@ Apache License Version 2.0
  * Prometheus Metrics Exposition Text Formats - [io.prometheus:prometheus-metrics-exposition-textformats](http://github.com/prometheus/client_java/client_java/prometheus-metrics-exposition-textformats)
  * Prometheus Metrics Model - [io.prometheus:prometheus-metrics-model](http://github.com/prometheus/client_java/client_java/prometheus-metrics-model)
  * Prometheus Metrics Tracer Common - [io.prometheus:prometheus-metrics-tracer-common](http://github.com/prometheus/client_java/client_java/prometheus-metrics-tracer/prometheus-metrics-tracer-common)
- * swagger-annotations-jakarta - [io.swagger.core.v3:swagger-annotations-jakarta](https://github.com/swagger-api/swagger-core/modules/swagger-annotations-jakarta)
- * swagger-core-jakarta - [io.swagger.core.v3:swagger-core-jakarta](https://github.com/swagger-api/swagger-core/modules/swagger-core-jakarta)
- * swagger-models-jakarta - [io.swagger.core.v3:swagger-models-jakarta](https://github.com/swagger-api/swagger-core/modules/swagger-models-jakarta)
+ * swagger-annotations - [io.swagger.core.v3:swagger-annotations](https://github.com/swagger-api/swagger-core/modules/swagger-annotations)
+ * swagger-core - [io.swagger.core.v3:swagger-core](https://github.com/swagger-api/swagger-core/modules/swagger-core)
+ * swagger-models - [io.swagger.core.v3:swagger-models](https://github.com/swagger-api/swagger-core/modules/swagger-models)
  * Jakarta Dependency Injection - [jakarta.inject:jakarta.inject-api](https://github.com/eclipse-ee4j/injection-api)
  * Jakarta Validation API - [jakarta.validation:jakarta.validation-api](https://beanvalidation.org)
  * Bean Validation API - [javax.validation:validation-api](http://beanvalidation.org)
@@ -285,6 +286,7 @@ Apache License Version 2.0
  * scala-library-bootstrapped - [org.scala-lang:scala-library](https://scala-lang.org/)
  * Scala Reflect - [org.scala-lang:scala-reflect](https://www.scala-lang.org/)
  * JSONassert - [org.skyscreamer:jsonassert](https://github.com/skyscreamer/JSONassert)
+ * SnakeYAML Engine - [org.snakeyaml:snakeyaml-engine](https://bitbucket.org/snakeyaml/snakeyaml-engine)
  * springdoc-openapi-starter-common - [org.springdoc:springdoc-openapi-starter-common](https://springdoc.org/springdoc-openapi-starter-common/)
  * springdoc-openapi-starter-webmvc-api - [org.springdoc:springdoc-openapi-starter-webmvc-api](https://springdoc.org/springdoc-openapi-starter-webmvc-api/)
  * springdoc-openapi-starter-webmvc-api - [org.springdoc:springdoc-openapi-starter-webmvc-api](https://springdoc.org/springdoc-openapi-starter-webmvc-api/)
@@ -398,7 +400,7 @@ Apache License Version 2.0
  * wiremock-spring-boot-standalone - [org.wiremock.integrations:wiremock-spring-boot-standalone](https://github.com/wiremock/wiremock-spring-boot)
  * snappy-java - [org.xerial.snappy:snappy-java](https://github.com/xerial/snappy-java)
  * org.xmlunit:xmlunit-core - [org.xmlunit:xmlunit-core](https://www.xmlunit.org/)
- * SnakeYAML - [org.yaml:snakeyaml](https://bitbucket.org/snakeyaml/snakeyaml)
+ * SnakeYAML - [org.yaml:snakeyaml](https://codeberg.org/snakeyaml/snakeyaml)
  * AWS Java SDK :: Annotations - [software.amazon.awssdk:annotations](https://aws.amazon.com/sdkforjava/core/annotations)
  * AWS Java SDK :: Services :: AppConfig - [software.amazon.awssdk:appconfig](https://aws.amazon.com/sdkforjava)
  * AWS Java SDK :: Services :: App Config Data - [software.amazon.awssdk:appconfigdata](https://aws.amazon.com/sdkforjava)
@@ -444,6 +446,7 @@ Apache License Version 2.0
  * Amazon MSK Library for AWS Identity and Access Management - [software.amazon.msk:aws-msk-iam-auth](https://docs.aws.amazon.com/msk/latest/developerguide/iam-access-control.html)
  * Jackson-core - [tools.jackson.core:jackson-core](https://github.com/FasterXML/jackson-core)
  * jackson-databind - [tools.jackson.core:jackson-databind](https://github.com/FasterXML/jackson)
+ * Jackson-dataformat-YAML - [tools.jackson.dataformat:jackson-dataformat-yaml](https://github.com/FasterXML/jackson-dataformats-text)
 
 BSD
 -------------------------------
@@ -579,6 +582,9 @@ MIT License
  * mbknor-jackson-jsonSchema - [com.kjetland:mbknor-jackson-jsonschema_2.13](https://github.com/mbknor/mbknor-jackson-jsonSchema)
  * semver4j - [com.vdurmont:semver4j](https://github.com/vdurmont/semver4j)
  * ClassGraph - [io.github.classgraph:classgraph](https://github.com/classgraph/classgraph)
+ * ClassGraph base - [io.github.classgraph:classgraph-base](https://github.com/classgraph/classgraph)
+ * ClassGraph classpath finder - [io.github.classgraph:classgraph-classpath](https://github.com/classgraph/classgraph)
+ * ClassGraph virtual filesystem - [io.github.classgraph:classgraph-vfs](https://github.com/classgraph/classgraph)
  * toml4j - [io.hotmoka:toml4j](http://moandjiezana.com/toml/toml4j)
  * core - [io.pact.plugin.driver:core](https://github.com/pact-foundation/pact-plugins)
  * Logstash Logback Encoder - [net.logstash.logback:logstash-logback-encoder](https://github.com/logfellow/logstash-logback-encoder)
@@ -618,7 +624,6 @@ Mozilla Public License, Version 2.0
 Public Domain
 -------------------------------
 
- * AOP alliance - [aopalliance:aopalliance](http://aopalliance.sourceforge.net)
  * HdrHistogram - [org.hdrhistogram:HdrHistogram](http://hdrhistogram.github.io/HdrHistogram/)
  * JSON in Java - [org.json:json](https://github.com/douglascrockford/JSON-java)
 
